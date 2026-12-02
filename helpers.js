@@ -18,12 +18,12 @@
     return { id: categoryId || 'original', label: 'Truyện sáng tác mới', icon: '✨', color: 'coral' };
   }
 
-  function encodeImagePath(filename) {
+ function encodeImagePath(filename) {
     var clean = String(filename || '');
     if (typeof clean.normalize === 'function') {
       clean = clean.normalize('NFC');
     }
-    return 'images/' + encodeURIComponent(clean);
+    return 'image/' + encodeURIComponent(clean);
   }
 
   function stripVietnameseTones(str) {
