@@ -42,8 +42,8 @@
     category: 'life-skills',
     description:
       'Đồng hành cùng hai bạn học sinh THCS Minh và An khám phá những thay đổi kỳ diệu của tuổi dậy thì, xây dựng "Vòng tròn an toàn", nhận diện cạm bẫy ngoài đời lẫn trên mạng, và làm chủ Quy tắc 3 bước HÉT - CHẠY - KỂ cùng Tổng đài 111.',
-    coverFilename: 'bìa -00.jpg',
-    coverUrl: encodeImagePath('bìa -00.jpg'),
+    coverFilename: 'bìa-00.jpg',
+    coverUrl: encodeImagePath('bìa-00.jpg'),
     totalContentPages: 15,
     pages: pages,
     completionBadge: {
