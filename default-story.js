@@ -5,7 +5,7 @@
   var encodeImagePath = StoryApp.Helpers.encodeImagePath;
 
   var pageFiles = [
-    { filename: 'bìa -00.jpg', title: 'Trang bìa: Cơ thể của bạn – Quyền của bạn' },
+    { filename: 'bìa-00.jpg', title: 'Trang bìa: Cơ thể của bạn – Quyền của bạn' },
     { filename: 'trang-01.jpg', title: 'Trang 1: Chiếc áo chật và những ngượng ngùng' },
     { filename: 'trang-02.jpg', title: 'Trang 2: Ranh giới vô hình' },
     { filename: 'trang-03.jpg', title: 'Trang 3: Quy tắc đồ bơi (Vùng riêng tư)' },
